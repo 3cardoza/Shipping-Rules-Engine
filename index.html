@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shipping Rules Engine </title>
+    <link rel="stylesheet" href="css/index.css">
+</head>
+<body>
+    <form>
+        <h1>Shipping Sistem</h1>
+        <label for="weigth">Enter the weigth</label>
+        <input id="weigth" type="number" placeholder="$">
+
+        <label for="isInternational">Is a internacional destination?</label>
+        <select name="international" id="isInternational">
+            <option value="true">True</option>
+            <option value="false">False</option>
+        </select>
+
+        <label for="isUrgent">Is an urgent shipment?</label>
+        <select name="urgent" id="isUrgent">
+            <option value="true">True</option>
+            <option value="false">False</option>
+        </select>
+
+        <button type="button" onclick="shippingType()">Calculate</button>
+
+        <p id="shippingType" style="white-space: pre-line;"></p>
+    </form>
+    
+    <script src="js/logic.js"></script>
+</body>
+</html>
